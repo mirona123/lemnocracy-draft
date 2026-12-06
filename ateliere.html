@@ -1,0 +1,447 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Ateliere de tâmplărie · Lemnocracy</title>
+<meta name="description" content="Ateliere de tâmplărie pentru copii, adulți și echipe, în curtea Fabrica Club, București. De la kituri gata tăiate, făcute pe loc, la piese construite în mai multe tururi.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Arimo:wght@700&family=Inter+Tight:wght@700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="site.css">
+<style>
+.ahero{padding:clamp(32px,4.5vw,60px) max(5vw,16px) clamp(40px,5vw,64px)}
+.ahero .wrap{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:28px clamp(28px,5vw,64px);align-items:center}
+.ahero h1{font-size:clamp(40px,6vw,76px)}
+.ahero .sub{font-family:"Inter Tight",Arial,sans-serif;font-weight:700;font-size:clamp(18px,2vw,26px);letter-spacing:-.01em;line-height:1.2;color:var(--soft);margin:14px 0 22px}
+.ahero figure{margin:0;position:relative;border-radius:8px;overflow:hidden;aspect-ratio:4/5;max-height:560px;background:var(--panel)}
+.ahero figure img{width:100%;height:100%;object-fit:cover;object-position:50% 18%}
+.ahero figcaption{position:absolute;left:10px;bottom:10px;background:var(--bg);color:var(--ink);padding:6px 11px;border-radius:5px;font-size:14px;font-weight:500}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:22px}
+.chips a{display:inline-flex;align-items:center;min-height:40px;padding:0 14px;border-radius:999px;border:1px solid var(--line);text-decoration:none;font-weight:600;font-size:15px}
+.chips a:hover{border-color:var(--ink)}
+
+/* the ladder: very simple -> semi-complex */
+.ladder{list-style:none;margin:36px 0 0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;align-items:end}
+.ladder li{background:var(--bg);border-radius:8px;padding:20px;border-top:4px solid var(--tan)}
+.ladder li:nth-child(1){min-height:200px}
+.ladder li:nth-child(2){min-height:240px}
+.ladder li:nth-child(3){min-height:280px;background:var(--char);color:var(--on)}
+.ladder li:nth-child(3) p{color:#cfc7bd}
+.ladder .lv{font-size:13px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:var(--tan-d)}
+.ladder li:nth-child(3) .lv{color:var(--tan)}
+.ladder h3{font-size:26px;margin:6px 0 8px}
+.ladder p{color:var(--soft);margin:0 0 10px;font-size:15px}
+.ladder .k{font-size:14px;font-weight:600}
+.arrowline{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-top:14px;font-size:14px;font-weight:600;color:var(--soft)}
+.arrowline span:nth-child(2){flex:1;height:2px;background:linear-gradient(90deg,var(--line),var(--tan));position:relative}
+.arrowline span:nth-child(2)::after{content:"";position:absolute;right:-1px;top:-5px;border:6px solid transparent;border-left:9px solid var(--tan)}
+.teamnote{margin:18px 0 0;padding:16px 20px;border-radius:8px;border:1px dashed var(--tan);background:var(--bg)}
+
+.meter{display:inline-flex;gap:4px;vertical-align:middle;margin-right:8px}
+.meter i{width:18px;height:6px;border-radius:3px;background:var(--line)}
+.meter i.on{background:var(--tan)}
+.offers{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px;margin-top:32px}
+.offer{border-top:3px solid var(--ink);padding-top:16px;display:flex;flex-direction:column}
+.offer .lvl{font-size:13px;font-weight:600;color:var(--soft);display:flex;align-items:center;flex-wrap:wrap;gap:4px}
+.offer h3{margin:8px 0 6px}
+.offer .how{color:var(--soft);margin:0 0 12px;font-size:15px}
+.facts2{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 14px;padding:0;list-style:none}
+.facts2 li{background:var(--panel);border-radius:4px;padding:3px 9px;font-size:13px;font-weight:600}
+.work .facts2 li{background:var(--bg)}
+.acts{list-style:none;margin:0;padding:0}
+.acts li{padding:10px 0;border-bottom:1px solid var(--line)}
+.acts b{display:block;font-weight:600}
+.acts span{color:var(--soft);font-size:15px}
+.acts .tur{display:block;font-size:14px;color:var(--soft);margin-top:2px}
+.acts .tur em{font-style:normal;font-weight:600;color:var(--tan-d)}
+.price{margin:14px 0 0;font-family:"Inter Tight",Arial,sans-serif;font-weight:800;font-size:20px;letter-spacing:-.015em}
+.price small{display:block;font-family:Inter,sans-serif;font-weight:400;font-size:14px;color:var(--soft);letter-spacing:0}
+.ages{margin:20px 0 0;font-size:15px;color:var(--soft)}
+.ages b{color:var(--ink)}
+
+.chal{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:32px}
+.chal article{background:var(--panel);border-radius:8px;padding:20px}
+.chal h3{font-size:20px;margin:0 0 6px}
+.chal p{margin:0 0 10px;color:var(--soft);font-size:15px}
+.chal .t{font-size:13px;font-weight:600;color:var(--tan-d)}
+.teamfmt{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px 48px;margin-top:36px;align-items:start}
+.teamfmt ol{margin:12px 0 0;padding-left:1.2em}
+.teamfmt li{margin-bottom:8px}
+.brief{border-left:4px solid var(--tan);padding:4px 0 4px 20px}
+.brief h3{margin-bottom:10px}
+.brief p{color:var(--soft);margin:0}
+.offers.two{grid-template-columns:repeat(2,minmax(0,1fr));margin-top:40px}
+.offers.two .price{margin-top:auto;padding-top:14px}
+.subsec{margin-top:clamp(40px,5vw,64px);padding-top:clamp(28px,4vw,40px);border-top:1px solid var(--line)}
+.subsec>h3{font-size:clamp(24px,2.6vw,32px)}
+.subsec>.how{color:var(--soft);max-width:65ch;margin:10px 0 0}
+.grpbar{display:flex;flex-wrap:wrap;align-items:end;justify-content:space-between;gap:16px 32px;margin-top:24px}
+.grpbar .facts2{margin:0}
+.grpbar .price{margin:0}
+.chal.q article{background:var(--bg);border:1px solid var(--line)}
+.aud{font-size:13px;font-weight:600;color:var(--tan-d)}
+
+.open{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-top:28px}
+.open div{background:var(--bg);border-radius:8px;padding:18px 20px;border-left:4px solid var(--tan)}
+.open b{display:block;font-family:"Inter Tight",Arial,sans-serif;font-weight:800;font-size:28px;letter-spacing:-.02em}
+.open span{color:var(--soft)}
+.dates{list-style:none;margin:32px 0 0;padding:0;border-top:3px solid var(--ink)}
+.dates li{display:grid;grid-template-columns:11em minmax(0,1fr) auto 10em;gap:8px 28px;align-items:center;padding:20px 0;border-bottom:1px solid var(--line)}
+.dates .when b,.dates .what b{display:block;font-family:"Inter Tight",Arial,sans-serif;font-weight:800;font-size:20px;letter-spacing:-.015em;line-height:1.15}
+.dates .what b{margin-bottom:2px}
+.dates .when span,.dates .what span{color:var(--soft);font-size:15px}
+.dates .what span.tag{display:inline-block;background:var(--tan);color:#231d17;font-size:13px;font-weight:600;padding:2px 8px;border-radius:4px;margin:0 6px 6px 0}
+.dates .what span.tag.o{background:transparent;border:1px solid var(--tan-d);color:var(--tan-d)}
+.dates .seats{font-weight:600;white-space:nowrap;text-align:right}
+.dates .seats small{display:block;font-weight:400;color:var(--soft);font-size:14px}
+.dates .full-up{color:var(--soft)}
+.dates li .btn{justify-content:center}
+.dates .walk{text-align:center;font-weight:600;color:var(--tan-d)}
+.none{margin-top:24px;padding:20px;border-radius:8px;background:var(--bg);border:1px solid var(--line)}
+.steps3{grid-template-columns:repeat(3,minmax(0,1fr))}
+.faq{margin-top:32px;border-top:3px solid var(--ink);max-width:860px}
+.faq details{border-bottom:1px solid var(--line)}
+.faq summary{cursor:pointer;list-style:none;display:flex;justify-content:space-between;gap:16px;padding:18px 0;font-family:"Inter Tight",Arial,sans-serif;font-weight:800;font-size:20px;letter-spacing:-.015em;line-height:1.2}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";color:var(--tan);font-size:26px;line-height:.9}
+.faq details[open] summary::after{content:"–"}
+.faq p{color:var(--soft);margin:0 0 18px;max-width:65ch}
+
+@media(max-width:900px){
+.ahero .wrap,.teamfmt{grid-template-columns:minmax(0,1fr)}.ahero figure{aspect-ratio:4/3}
+.offers,.offers.two,.chal{grid-template-columns:minmax(0,1fr)}
+.ladder{grid-template-columns:minmax(0,1fr)}.ladder li{min-height:0!important}
+.arrowline{display:none}
+.dates li{grid-template-columns:minmax(0,1fr) auto}.dates .what{grid-column:1/-1;grid-row:2}.dates li .btn,.dates .walk{grid-column:1/-1}}
+@media(max-width:600px){.steps3,.open{grid-template-columns:minmax(0,1fr)}}
+.chal.q{grid-template-columns:repeat(4,minmax(0,1fr))}
+@media(max-width:900px){.chal.q{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:600px){.chal.q{grid-template-columns:minmax(0,1fr)}}
+</style>
+</head>
+<body>
+<header>
+ <div class="hd">
+  <a class="logo" href="index.html" aria-label="Lemnocracy, pagina principală">
+   <img src="pumn.svg" alt="" width="251" height="324">
+   <span class="wm" aria-hidden="true">Le<br>mno<br>cra<br>cy</span>
+  </a>
+  <nav aria-label="Secțiuni"><ul>
+   <li><a href="index.html#servicii">Servicii</a></li>
+   <li><a href="index.html#lucrari">Lucrări</a></li>
+   <li><a href="index.html#cum">Cum lucrăm</a></li>
+   <li><a href="ateliere.html" aria-current="page">Ateliere</a></li>
+   <li><a href="index.html#contact">Contact</a></li>
+  </ul></nav>
+  <a class="btn b-red" href="#rezerva">Rezervă un loc</a>
+ </div>
+</header>
+
+<main id="top">
+<section class="ahero" aria-labelledby="h1">
+ <div class="wrap">
+  <div>
+   <h1 id="h1">Mâinile pe lemn.</h1>
+   <p class="sub">Ateliere pentru copii, adulți și echipe.</p>
+   <p class="lead">Pornim de la foarte simplu și urcăm, treaptă cu treaptă, până la semi-complex. Începi cu un kit gata tăiat, făcut pe loc în jumătate de oră. Continui cu un atelier de o seară. Iar dacă te prinde, construiești o piesă adevărată, în mai multe tururi.</p>
+   <div class="cta">
+    <a class="btn b-red" href="#trepte">Vezi treptele</a>
+    <a class="btn b-line" href="#calendar">Calendar</a>
+   </div>
+   <div class="chips" role="navigation" aria-label="Pentru cine"><a href="#copii">Copii</a><a href="#adulti">Adulți</a><a href="#echipe">Grupuri și echipe</a><a href="#calendar">Program deschis</a></div>
+  </div>
+  <figure><img src="poze/proces-lemn.jpg" alt="Grinzi de lemn stivuite în atelier, cu o ceașcă deasupra" width="734" height="1100"><figcaption>Cafeaua e inclusă. La adulți.</figcaption></figure>
+ </div>
+</section>
+
+<section class="band work" id="trepte" aria-labelledby="h-tr">
+ <div class="wrap">
+  <h2 id="h-tr">Trei trepte, de la foarte simplu la semi-complex</h2>
+  <p class="lead" style="margin-top:14px">Fiecare treaptă cere puțin mai mult timp și te învață puțin mai mult. Nu e obligatoriu să începi de jos, dar e cel mai ușor așa.</p>
+  <ol class="ladder">
+   <li><span class="lv">Treapta 1 · foarte simplu</span><h3>Pe loc</h3><p>Fără programare. Alegi un kit gata tăiat, îl montezi, îl vopsești și îl iei acasă.</p><span class="k">20–60 de minute</span></li>
+   <li><span class="lv">Treapta 2 · simplu</span><h3>O sesiune</h3><p>Atelier programat, în grupă mică. Un obiect început și terminat în aceeași zi.</p><span class="k">2–3 ore</span></li>
+   <li><span class="lv">Treapta 3 · semi-complex</span><h3>În tururi</h3><p>O piesă mai mare, construită în 2 sau 3 tururi. Între tururi, piesa te așteaptă pe raftul atelierului, cu numele tău pe ea.</p><span class="k">2–3 întâlniri</span></li>
+  </ol>
+  <div class="arrowline" aria-hidden="true"><span>foarte simplu</span><span></span><span>semi-complex</span></div>
+  <p class="teamnote"><b>Pentru grupuri și echipe</b> avem formate separate: <a href="#grupuri">questuri</a> pentru prieteni și aniversări, <a href="#firme">provocări</a> pentru firme.</p>
+ </div>
+</section>
+
+<section class="band" id="copii" aria-labelledby="h-c">
+ <div class="wrap">
+  <h2 id="h-c">Copii</h2>
+  <p class="lead" style="margin-top:14px">Fără scule tăietoare. Piesele vin gata tăiate la CNC și laser, iar copiii le scot din placă, le îmbină, lipesc, șlefuiesc și vopsesc.</p>
+  <div class="offers">
+   <article class="offer">
+    <span class="lvl"><span class="meter" aria-hidden="true"><i class="on"></i><i></i><i></i></span>Treapta 1 · foarte simplu</span>
+    <h3>Pe loc</h3>
+    <p class="how">Vii în programul deschis, între 16 și 18, și alegi un kit. Fără programare.</p>
+    <ul class="facts2"><li>20–45 min</li><li>vopsea inclusă</li></ul>
+    <ul class="acts">
+     <li><b>Mașinuța pe roți</b><span>Piese scoase din placă, roți pe ax, două culori la alegere.</span></li>
+     <li><b>Animalul din fante</b><span>Un animal 3D care se montează fără niciun strop de lipici.</span></li>
+     <li><b>Cutiuța comorilor</b><span>Patru pereți, un capac glisant și un loc pentru secrete.</span></li>
+     <li><b>Ornamente de sezon</b><span>Brăduți, fulgi și inimioare de pictat și de agățat.</span></li>
+    </ul>
+    <p class="price">45–70 lei<small>prețul kitului, după model</small></p>
+   </article>
+   <article class="offer">
+    <span class="lvl"><span class="meter" aria-hidden="true"><i class="on"></i><i class="on"></i><i></i></span>Treapta 2 · simplu</span>
+    <h3>O sesiune</h3>
+    <p class="how">Atelier programat, în grupă. Construim, apoi testăm ce am construit.</p>
+    <ul class="facts2"><li>2 ore</li><li>max. 8 copii</li></ul>
+    <ul class="acts">
+     <li><b>Barca cu elastic</b><span>Se construiește, se întoarce elasticul și se testează în cuvă.</span></li>
+     <li><b>Catapulta</b><span>Montaj, reglaj și concurs de aruncat ghemotoace.</span></li>
+     <li><b>Xilofonul</b><span>Lamele gata acordate, cadrul îl montezi tu. Apoi, concert.</span></li>
+     <li><b>Zmeul</b><span>Șipci legate cu sfoară, pânză și coadă lungă. Primăvara.</span></li>
+    </ul>
+    <p class="price">120 lei<small>de copil, materiale incluse</small></p>
+   </article>
+   <article class="offer">
+    <span class="lvl"><span class="meter" aria-hidden="true"><i class="on"></i><i class="on"></i><i class="on"></i></span>Treapta 3 · semi-complex</span>
+    <h3>În tururi</h3>
+    <p class="how">O piesă mare, în două tururi. Între ele, piesa stă la noi pe raft.</p>
+    <ul class="facts2"><li>2 × 2 ore</li><li>max. 8 copii</li></ul>
+    <ul class="acts">
+     <li><b>Căsuța de păpuși</b><span class="tur"><em>Turul 1:</em> se asamblează · <em>Turul 2:</em> se vopsește și se mobilează</span></li>
+     <li><b>Garajul cu rampe</b><span class="tur"><em>Turul 1:</em> etaje și rampe · <em>Turul 2:</em> culori și indicatoare</span></li>
+     <li><b>Hrănitoarea de păsări</b><span class="tur"><em>Turul 1:</em> se asamblează · <em>Turul 2:</em> se vopsește și primește sfoara de agățat</span></li>
+    </ul>
+    <p class="price">220 lei<small>de copil, pentru ambele tururi</small></p>
+   </article>
+  </div>
+  <p class="ages"><b>Vârste:</b> 4–6 ani, cu un părinte alături · 7–12 ani, pe cont propriu.</p>
+ </div>
+</section>
+
+<section class="band work" id="adulti" aria-labelledby="h-a">
+ <div class="wrap">
+  <h2 id="h-a">Adulți</h2>
+  <p class="lead" style="margin-top:14px">De la finisajul unui obiect gata tăiat până la o piesă de mobilier pe care o folosești ani de zile. Cu cât revii de mai multe ori, cu atât lucrezi mai mult cu sculele adevărate.</p>
+  <div class="offers">
+   <article class="offer">
+    <span class="lvl"><span class="meter" aria-hidden="true"><i class="on"></i><i></i><i></i></span>Treapta 1 · foarte simplu</span>
+    <h3>Pe loc</h3>
+    <p class="how">Vii în programul deschis, între 18 și 20. Cafeaua e inclusă, telefonul stă în buzunar.</p>
+    <ul class="facts2"><li>30–60 min</li><li>fără programare</li></ul>
+    <ul class="acts">
+     <li><b>Suporturi de pahar</b><span>Set de patru, șlefuite și unse cu ulei.</span></li>
+     <li><b>Spatula</b><span>Vine gata modelată. Tu îi dai netezimea și uleiul.</span></li>
+     <li><b>Tocătorul mic</b><span>Rotunjești muchiile, șlefuiești, ungi. Îl folosești de mâine.</span></li>
+    </ul>
+    <p class="price">60–90 lei<small>după obiect</small></p>
+   </article>
+   <article class="offer">
+    <span class="lvl"><span class="meter" aria-hidden="true"><i class="on"></i><i class="on"></i><i></i></span>Treapta 2 · simplu</span>
+    <h3>O sesiune</h3>
+    <p class="how">O seară în atelier. Măsori, tai, șlefuiești și finisezi un obiect întreg.</p>
+    <ul class="facts2"><li>3 ore</li><li>max. 6 persoane</li></ul>
+    <ul class="acts">
+     <li><b>Suportul de telefon</b><span>Trei piese și un unghi bun pentru apeluri video.</span></li>
+     <li><b>Tocătorul de la zero</b><span>Din scândură brută până la ulei pe lemn.</span></li>
+     <li><b>Suportul de chei</b><span>Ca să nu le mai cauți dimineața.</span></li>
+     <li><b>Raftul mic de perete</b><span>Prima ta îmbinare adevărată.</span></li>
+    </ul>
+    <p class="price">220 lei<small>de persoană, materiale incluse</small></p>
+   </article>
+   <article class="offer">
+    <span class="lvl"><span class="meter" aria-hidden="true"><i class="on"></i><i class="on"></i><i class="on"></i></span>Treapta 3 · semi-complex</span>
+    <h3>În tururi</h3>
+    <p class="how">Tot drumul unei piese: măsurat, debitat, încleiat, șlefuit, finisat. Singurele alegeri cu trei tururi.</p>
+    <ul class="facts2"><li>2–3 × 3 ore</li><li>max. 6 persoane</li></ul>
+    <ul class="acts">
+     <li><b>Scăunelul</b><span class="tur"><em>Turul 1:</em> măsurat și debitat · <em>Turul 2:</em> încleiat · <em>Turul 3:</em> șlefuit și finisat</span></li>
+     <li><b>Cutia cu coadă de rândunică</b><span class="tur"><em>Turul 1:</em> trasat și tăiat îmbinările · <em>Turul 2:</em> încleiat și finisat</span></li>
+     <li><b>Taburetul</b><span class="tur"><em>Turul 1:</em> picioare și cadru · <em>Turul 2:</em> blat, șlefuit, ulei</span></li>
+    </ul>
+    <p class="price">450–650 lei<small>pentru toate tururile, după piesă</small></p>
+   </article>
+  </div>
+  <p class="ages"><b>Carnet de atelier:</b> fiecare sesiune primește o ștampilă. După trei obiecte, ai o seară de atelier liber, cu scule și sfaturi.</p>
+ </div>
+</section>
+
+<section class="band" id="echipe" aria-labelledby="h-e">
+ <div class="wrap">
+  <h2 id="h-e">Grupuri și echipe</h2>
+  <p class="lead" style="margin-top:14px">Două formate diferite, pentru nevoi diferite. Pentru prieteni și aniversări avem questuri de atelier, cu cronometru și premiu. Pentru firme avem provocări cu o greșeală ascunsă, gândite pentru ce vrea echipa să exerseze.</p>
+
+  <div class="subsec" id="grupuri">
+   <span class="aud">Prieteni, aniversări, quest de ziua ta</span>
+   <h3>Grupuri: questuri de atelier</h3>
+   <p class="how">Echipe mici, cronometru pornit, câștigă cine termină primul sau construiește cel mai bine. Fiecare pleacă acasă cu o medalie de lemn gravată.</p>
+   <div class="chal q">
+    <article><h3>Evadarea din atelier</h3><p>Cheia e într-o cutie, cutia are un cifru, iar cifrul e ascuns în lemn. Aveți 60 de minute.</p><span class="t">logică · mecanisme din lemn</span></article>
+    <article><h3>Podul care ține</h3><p>Șipci, sfoară și două mese. Câștigă podul care ține cele mai multe sticle de apă.</p><span class="t">construcție · concurs</span></article>
+    <article><h3>Turnul</h3><p>Piese numărate, timp limitat. Cel mai înalt turn care stă în picioare 30 de secunde.</p><span class="t">echilibru · strategie</span></article>
+    <article><h3>Mini-golful</h3><p>Fiecare echipă construiește o pistă. Apoi, turneu pe toate pistele.</p><span class="t">construcție · turneu</span></article>
+   </div>
+   <div class="grpbar">
+    <ul class="facts2"><li>8–16 persoane</li><li>3 ore</li><li>copii de la 8 ani sau adulți</li><li>în atelier</li></ul>
+    <p class="price">de la 250 lei<small>de persoană</small></p>
+   </div>
+  </div>
+
+  <div class="subsec" id="firme">
+   <span class="aud">Team building corporate</span>
+   <h3>Echipe de firmă: provocări</h3>
+   <p class="how">Fiecare provocare are o greșeală ascunsă. Nu vă spunem care. Treaba echipei e să o observe, să o spună și să ceară ajutor la timp. Provocările se aleg după ce vrea echipa să exerseze: comunicare, feedback, cum se cere ajutorul.</p>
+   <div class="chal">
+    <article><h3>Rama strâmbă</h3><p>Patru laturi, patru unghiuri drepte. Teoretic.</p><span class="t">atenție la detalii · curajul de a spune</span></article>
+    <article><h3>Planul aproape corect</h3><p>Desenul e clar și cotele sunt toate acolo. Aproape toate bune.</p><span class="t">verificare înainte de execuție</span></article>
+    <article><h3>Piesa rătăcită</h3><p>Ai tot ce îți trebuie. Sau aproape tot.</p><span class="t">colaborare între echipe</span></article>
+    <article><h3>Întâlnirea de la mijloc</h3><p>Două echipe, o bancă, câte o jumătate fiecare. Se întâlnesc la milimetru, sau deloc.</p><span class="t">comunicare · același reper</span></article>
+    <article><h3>Clientul se răzgândește</h3><p>Brief-ul e final. Până la jumătatea atelierului.</p><span class="t">adaptare la schimbare</span></article>
+    <article><h3>Constructorul orb</h3><p>Unul vede planul, altul ține piesele. Restul e comunicare.</p><span class="t">instrucțiuni clare · încredere</span></article>
+   </div>
+   <div class="teamfmt">
+    <div>
+     <h3>Cum decurge</h3>
+     <ol>
+      <li>Briefing cu HR: stabilim ce exersează echipa și alegem provocările.</li>
+      <li>În atelier, fiecare echipă primește o provocare și piesele gata pregătite. Ajutorul se cere, dar costă: jetoane sau minute.</li>
+      <li>La final, piesele echipelor se îmbină într-un singur obiect, care rămâne la birou.</li>
+      <li>Debriefing: când ați observat greșeala, cine a spus primul și de ce ați așteptat.</li>
+     </ol>
+    </div>
+    <div class="brief">
+     <h3>Briefing și debriefing, făcute ca la carte</h3>
+     <p>Virgil are licență în psihologie la Universitatea din București și experiență în resurse umane. Înainte de atelier, stabilim cu voi ce vrea echipa să exerseze. La final, conduce discuția despre ce s-a întâmplat la banc. În lemn, ca și în echipe, greșelile mici se văd ușor dacă știi unde să te uiți.</p>
+    </div>
+   </div>
+   <div class="grpbar">
+    <ul class="facts2"><li>de la 8 persoane</li><li>3–4 ore</li><li>în atelier</li></ul>
+    <p class="price">La cerere<small>după obiective și mărimea echipei</small></p>
+   </div>
+  </div>
+  <p class="ages">Scule de mână și piese pregătite dinainte. Nu e nevoie de experiență, doar de ochi atenți.</p>
+ </div>
+</section>
+
+<section class="band work" id="calendar" aria-labelledby="h-d">
+ <div class="wrap">
+  <h2 id="h-d">Program deschis și calendar</h2>
+  <p class="lead" style="margin-top:14px">În zilele fără grupe programate sau ateliere tematice, atelierul e deschis pentru Pe loc. Vii direct, fără rezervare.</p>
+  <div class="open">
+   <div><b>16:00–18:00</b><span>copii, cu kituri Pe loc</span></div>
+   <div><b>18:00–20:00</b><span>adulți, cu kituri Pe loc</span></div>
+  </div>
+  <ol class="dates" id="dates"></ol>
+  <div class="none"><b>Nicio dată nu ți se potrivește?</b> Spune-ne ce zi și pentru câte persoane, și facem o grupă. Aniversările se fac tot așa, la cerere.</div>
+ </div>
+</section>
+
+<section class="band" id="cum-rezervi" aria-labelledby="h-r">
+ <div class="wrap">
+  <h2 id="h-r">Cum ajungi la banc</h2>
+  <ol class="steps steps3">
+   <li><b>Pe loc</b><span>Fără rezervare. Vii într-o zi de program deschis și alegi kitul.</span></li>
+   <li><b>O sesiune sau În tururi</b><span>Ne scrii pe WhatsApp cu numele și câte locuri vrei. Îți confirmăm locurile și cum plătești.</span></li>
+   <li><b>Grupuri și echipe</b><span>Ne spui câte persoane sunteți și ce dată vă convine. Pentru firme, stabilim împreună obiectivele, apoi revenim cu oferta.</span></li>
+  </ol>
+ </div>
+</section>
+
+<section class="band work" id="intrebari" aria-labelledby="h-q">
+ <div class="wrap">
+  <h2 id="h-q">Întrebări, înainte să vii</h2>
+  <div class="faq">
+   <details><summary>Trebuie să am experiență?</summary><p>Deloc. De aceea pornim de la foarte simplu. Treapta 1 nu cere nimic în afară de mâini. Până la Treapta 3 ai deja câteva obiecte făcute și știi ce faci.</p></details>
+   <details><summary>E sigur pentru copii?</summary><p>Copiii nu lucrează cu scule tăietoare. Piesele vin gata tăiate la CNC și laser, iar copiii le îmbină, lipesc, șlefuiesc și vopsesc, sub ochii noștri tot timpul.</p></details>
+   <details><summary>Ce se întâmplă între tururi?</summary><p>Piesa stă pe raftul atelierului, cu numele tău pe ea. Nimeni nu votează în locul tău și nimeni nu se atinge de ea până la turul următor.</p></details>
+   <details><summary>Pot rămâne părinții?</summary><p>Da, și au unde. Terasa Fabrica Club e chiar la ușa atelierului, iar cafeaua o puteți cere direct în atelier. Voi stați la o cafea, copiii lucrează. Măcar pentru două ore, rolurile se inversează.</p></details>
+   <details><summary>Ce îmbrac?</summary><p>Ceva ce nu-ți pare rău să prindă rumeguș sau vopsea și pantofi închiși. Șorțurile le avem noi.</p></details>
+   <details><summary>Faceți și aniversări sau grupe private?</summary><p>Da. Ne spui data, vârstele și câte persoane, iar noi alegem împreună ce construiți.</p></details>
+  </div>
+ </div>
+</section>
+
+<section class="band contact" id="rezerva" aria-labelledby="h-k">
+ <div class="wrap">
+  <div>
+   <h2 id="h-k">Rezervă un loc</h2>
+   <p class="lead" style="margin-top:14px">Pentru Pe loc nu ai nevoie de rezervare. Pentru O sesiune, În tururi, echipe și aniversări, scrie pe WhatsApp sau sună.</p>
+   <a class="tel" href="tel:+40793388199">0793 388 199</a>
+   <dl>
+    <dt>Vorbești cu</dt><dd>Virgil</dd>
+    <dt>Telefon</dt><dd>0793 388 199, apel sau WhatsApp</dd>
+    <dt>Atelier</dt><dd>Curtea Fabrica Club, Str. 11 Iunie nr. 50, București</dd>
+   </dl>
+  </div>
+  <form id="f" novalidate>
+   <label>Nume<input id="f-nume" autocomplete="name"></label>
+   <label>Câte persoane?<input id="f-nr" inputmode="numeric"></label>
+   <label class="full">Ce atelier?
+    <select id="f-tip"></select>
+   </label>
+   <label class="full">Detalii<textarea id="f-msg" placeholder="Vârsta copiilor, data dorită, ce ați vrea să construiți"></textarea></label>
+   <div class="full" style="display:flex;flex-wrap:wrap;gap:12px;align-items:center">
+    <button class="btn b-red" type="submit">Trimite pe WhatsApp</button>
+    <p class="fnote">Se deschide conversația cu mesajul gata scris.</p>
+   </div>
+  </form>
+ </div>
+</section>
+</main>
+<footer><div class="wrap"><span class="logo"><img src="pumn.svg" alt="" width="251" height="324" loading="lazy"><span class="wm">Le<br>mno<br>cra<br>cy</span></span><span>Lemnul la putere · Lucruri noi. Piese vechi. Mâini împreună.</span><span>0793 388 199</span></div></footer>
+
+<script>
+{
+ // CALENDAR. Un rând = o zi.
+ // Program deschis: [data AAAA-LL-ZZ, ziua afișată, ora, 'deschis']
+ // Atelier programat: [data, ziua afișată, ora, public, treapta, titlu, descriere, locuri libere, locuri total, preț]
+ // Datele trecute dispar singure.
+ const cal=[
+  ['2026-12-16','Miercuri, 16 decembrie','16:00–20:00','deschis'],
+  ['2026-12-19','Sâmbătă, 19 decembrie','11:00–13:00','Copii, 7–12 ani','O sesiune','Barca cu elastic','Construim, apoi o testăm în cuvă.',5,8,'120 lei'],
+  ['2027-01-06','Miercuri, 6 ianuarie','16:00–20:00','deschis'],
+  ['2027-01-07','Joi, 7 ianuarie','18:00–21:00','Adulți','Turul 1 din 3','Scăunelul','Măsurat și debitat. Turul 2 pe 14 ianuarie, turul 3 pe 21 ianuarie.',2,6,'650 lei'],
+  ['2027-01-09','Sâmbătă, 9 ianuarie','11:00–13:00','Copii, 7–12 ani','Turul 1 din 2','Căsuța de păpuși','Se asamblează. Turul 2 pe 16 ianuarie: vopsit și mobilier.',0,8,'220 lei'],
+  ['2027-01-13','Miercuri, 13 ianuarie','16:00–20:00','deschis']
+ ];
+ const wa=t=>'https://wa.me/40793388199?text='+encodeURIComponent(t);
+ const today=new Date().toISOString().slice(0,10);
+ const next=cal.filter(d=>d[0]>=today);
+ const ol=document.getElementById('dates');
+ ol.innerHTML=next.map(d=>{
+  if(d[3]==='deschis'){const [,zi,ora]=d;return `<li>
+   <div class="when"><b>${zi}</b><span>${ora}</span></div>
+   <div class="what"><span class="tag o">Program deschis</span><b>Pe loc</b><span>Copii 16–18, adulți 18–20. Alegi un kit și te apuci.</span></div>
+   <div class="seats">Fără rezervare<small>kit 45–90 lei</small></div>
+   <span class="walk">Vino direct</span></li>`}
+  const [,zi,ora,pub,tr,t,desc,liber,total,pret]=d;
+  return `<li>
+   <div class="when"><b>${zi}</b><span>${ora}</span></div>
+   <div class="what"><span class="tag">${pub}</span><span class="tag o">${tr}</span><b>${t}</b><span>${desc}</span></div>
+   <div class="seats ${liber?'':'full-up'}">${liber?`${liber} din ${total} locuri`:'Complet'}<small>${pret}</small></div>
+   ${liber?`<a class="btn b-red" href="${wa(`Bună ziua, aș vrea să rezerv la atelierul „${t}” (${tr.toLowerCase()}) din ${zi.toLowerCase()}, ${ora.split('–')[0]}.`)}" target="_blank" rel="noopener">Rezervă</a>`:`<a class="btn b-line" href="${wa(`Bună ziua, atelierul „${t}” din ${zi.toLowerCase()} e complet. Mă puneți pe lista de așteptare?`)}" target="_blank" rel="noopener">Listă de așteptare</a>`}
+  </li>`}).join('');
+ if(!next.length)ol.hidden=true;
+
+ const sel=document.getElementById('f-tip');
+ const dated=next.filter(d=>d[3]!=='deschis'&&d[7]).map(d=>`${d[5]}, ${d[4].toLowerCase()} (${d[1].toLowerCase()})`);
+ const grp=(l,o)=>`<optgroup label="${l}">${o.map(x=>`<option>${x}</option>`).join('')}</optgroup>`;
+ sel.innerHTML=(dated.length?grp('Din calendar',dated):'')+
+  grp('Copii',['Copii · O sesiune','Copii · În tururi'])+
+  grp('Adulți',['Adulți · O sesiune','Adulți · În tururi'])+
+  grp('Grupuri și echipe',['Grup sau aniversare · Quest','Team building de firmă','Atelier privat pentru copii']);
+
+ document.getElementById('f').addEventListener('submit',e=>{
+  e.preventDefault();
+  const v=id=>document.getElementById(id).value.trim();
+  const lines=['Bună ziua, vă scriu de pe pagina de ateliere Lemnocracy.',
+   v('f-nume')&&('Nume: '+v('f-nume')),
+   'Atelier: '+v('f-tip'),
+   v('f-nr')&&('Persoane: '+v('f-nr')),
+   v('f-msg')&&('Detalii: '+v('f-msg'))].filter(Boolean);
+  const a=document.createElement('a');a.href=wa(lines.join('\n'));a.target='_blank';a.rel='noopener';
+  document.body.appendChild(a);a.click();a.remove();
+ });
+}
+</script>
+</body>
+</html>
