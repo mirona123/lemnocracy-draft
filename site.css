@@ -398,3 +398,9 @@ body .ahero figure{border-radius:999px 999px 16px 16px;max-height:600px}
 .lang a{color:var(--soft)}.lang a:hover{color:var(--ink)}.lang b{color:var(--ink);text-decoration:underline;text-decoration-color:var(--tan);text-underline-offset:4px}
 @media(max-width:760px){.lang{margin-left:auto}.hd .lang~.btn{margin-left:0}}
 html[lang="en"] .hero .sub span{display:block}
+/* Portret Virgil: contact și briefing */
+.who{float:right;width:clamp(120px,13vw,160px);margin:0 0 12px 24px}
+.who img{display:block;width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;border-radius:999px 999px 14px 14px}
+.who figcaption{font-family:"Lexend Giga",Arial,sans-serif;font-size:11px;letter-spacing:.14em;text-transform:uppercase;text-align:center;margin-top:8px}
+.brief .who{width:clamp(100px,10vw,130px)}
+@media(max-width:600px){.who{width:104px;margin:0 0 8px 16px}}
