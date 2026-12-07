@@ -1,0 +1,499 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>Woodworking workshops in English · Lemnocracy, Bucharest</title>
+<meta name="description" content="Woodworking workshops in English for kids, teens, adults and teams, in the Fabrica Club courtyard, Bucharest. From pre-cut drop-in kits to pieces built over several rounds.">
+<link rel="alternate" hreflang="ro" href="../ateliere.html">
+<link rel="alternate" hreflang="en" href="ateliere.html">
+<link rel="icon" href="../pumn.svg" type="image/svg+xml">
+<link rel="stylesheet" href="../site.css">
+<style>
+.ahero{padding:clamp(32px,4.5vw,60px) max(5vw,16px) clamp(40px,5vw,64px)}
+.ahero .wrap{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:28px clamp(28px,5vw,64px);align-items:center}
+.ahero h1{font-size:clamp(40px,6vw,76px)}
+.ahero .sub{font-family:"Inter Tight",Arial,sans-serif;font-weight:700;font-size:clamp(18px,2vw,26px);letter-spacing:-.01em;line-height:1.2;color:var(--soft);margin:14px 0 22px}
+.ahero figure{margin:0;position:relative;border-radius:8px;overflow:hidden;aspect-ratio:4/5;max-height:560px;background:var(--panel)}
+.ahero figure img{width:100%;height:100%;object-fit:cover;object-position:50% 18%}
+.ahero figcaption{position:absolute;left:10px;bottom:10px;background:var(--bg);color:var(--ink);padding:6px 11px;border-radius:5px;font-size:14px;font-weight:500}
+.chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:22px}
+.chips a{display:inline-flex;align-items:center;min-height:44px;padding:0 16px;border-radius:999px;border:1px solid var(--line);text-decoration:none;font-weight:600;font-size:15px}
+.chips a:hover{border-color:var(--ink)}
+
+/* the ladder: very simple -> semi-complex */
+.ladder{list-style:none;margin:36px 0 0;padding:0;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;align-items:end}
+.ladder li{background:var(--bg);border-radius:8px;padding:20px;border-top:4px solid var(--tan)}
+.ladder li:nth-child(1){min-height:200px}
+.ladder li:nth-child(2){min-height:240px}
+.ladder li:nth-child(3){min-height:280px;background:var(--char);color:var(--on)}
+.ladder li:nth-child(3) p{color:#cfc7bd}
+.ladder .lv{font-size:13px;font-weight:600;letter-spacing:.06em;text-transform:uppercase;color:var(--tan-d)}
+.ladder li:nth-child(3) .lv{color:var(--tan)}
+.ladder h3{font-size:26px;margin:6px 0 8px}
+.ladder p{color:var(--soft);margin:0 0 10px;font-size:15px}
+.ladder .k{font-size:14px;font-weight:600}
+.arrowline{display:flex;justify-content:space-between;align-items:center;gap:12px;margin-top:14px;font-size:14px;font-weight:600;color:var(--soft)}
+.arrowline span:nth-child(2){flex:1;height:2px;background:linear-gradient(90deg,var(--line),var(--tan));position:relative}
+.arrowline span:nth-child(2)::after{content:"";position:absolute;right:-1px;top:-5px;border:6px solid transparent;border-left:9px solid var(--tan)}
+.teamnote{margin:18px 0 0;padding:16px 20px;border-radius:8px;border:1px dashed var(--tan);background:var(--bg)}
+
+.meter{display:inline-flex;gap:4px;vertical-align:middle;margin-right:8px}
+.meter i{width:18px;height:6px;border-radius:3px;background:var(--line)}
+.meter i.on{background:var(--tan)}
+.offers{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px;margin-top:32px}
+.offer{border-top:3px solid var(--ink);padding-top:16px;display:flex;flex-direction:column}
+.offer .lvl{font-size:13px;font-weight:600;color:var(--soft);display:flex;align-items:center;flex-wrap:wrap;gap:4px}
+.offer h3{margin:8px 0 6px}
+.offer .how{color:var(--soft);margin:0 0 12px;font-size:15px}
+.facts2{display:flex;flex-wrap:wrap;gap:6px;margin:0 0 14px;padding:0;list-style:none}
+.facts2 li{background:var(--panel);border-radius:4px;padding:3px 9px;font-size:13px;font-weight:600}
+.work .facts2 li{background:var(--bg)}
+.acts{list-style:none;margin:0;padding:0}
+.acts li{padding:10px 0;border-bottom:1px solid var(--line)}
+.acts b{display:block;font-weight:600}
+.acts span{color:var(--soft);font-size:15px}
+.acts .tur{display:block;font-size:14px;color:var(--soft);margin-top:2px}
+.acts .tur em{font-style:normal;font-weight:600;color:var(--tan-d)}
+.price{margin:14px 0 0;font-family:"Inter Tight",Arial,sans-serif;font-weight:800;font-size:20px;letter-spacing:-.015em}
+.price small{display:block;font-family:Inter,sans-serif;font-weight:400;font-size:14px;color:var(--soft);letter-spacing:0}
+.ages{margin:20px 0 0;font-size:15px;color:var(--soft)}
+.ages b{color:var(--ink)}
+
+.chal{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;margin-top:32px}
+.chal article{background:var(--panel);border-radius:8px;padding:20px}
+.chal h3{font-size:20px;margin:0 0 6px}
+.chal p{margin:0 0 10px;color:var(--soft);font-size:15px}
+.chal .t{font-size:13px;font-weight:600;color:var(--tan-d)}
+.teamfmt{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:24px 48px;margin-top:36px;align-items:start}
+.teamfmt ol{margin:12px 0 0;padding-left:1.2em}
+.teamfmt li{margin-bottom:8px}
+.brief{border-left:4px solid var(--tan);padding:4px 0 4px 20px}
+.brief h3{margin-bottom:10px}
+.brief p{color:var(--soft);margin:0}
+.offers.two{grid-template-columns:repeat(2,minmax(0,1fr));margin-top:40px}
+.offers.two .price{margin-top:auto;padding-top:14px}
+.subsec{margin-top:clamp(40px,5vw,64px);padding-top:clamp(28px,4vw,40px);border-top:1px solid var(--line)}
+.subsec>h3{font-size:clamp(24px,2.6vw,32px)}
+.subsec>.how{color:var(--soft);max-width:65ch;margin:10px 0 0}
+.grpbar{display:flex;flex-wrap:wrap;align-items:end;justify-content:space-between;gap:16px 32px;margin-top:24px}
+.grpbar .facts2{margin:0}
+.grpbar .price{margin:0}
+.chal.q article{background:var(--bg);border:1px solid var(--line)}
+.aud{font-size:13px;font-weight:600;color:var(--tan-d)}
+
+.open{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px;margin-top:28px}
+.open div{background:var(--bg);border-radius:8px;padding:18px 20px;border-left:4px solid var(--tan)}
+.open b{display:block;font-family:"Inter Tight",Arial,sans-serif;font-weight:800;font-size:28px;letter-spacing:-.02em}
+.open span{color:var(--soft)}
+.dates{list-style:none;margin:32px 0 0;padding:0;border-top:3px solid var(--ink)}
+.dates li{display:grid;grid-template-columns:11em minmax(0,1fr) auto 10em;gap:8px 28px;align-items:center;padding:20px 0;border-bottom:1px solid var(--line)}
+.dates .when b,.dates .what b{display:block;font-family:"Inter Tight",Arial,sans-serif;font-weight:800;font-size:20px;letter-spacing:-.015em;line-height:1.15}
+.dates .what b{margin-bottom:2px}
+.dates .when span,.dates .what span{color:var(--soft);font-size:15px}
+.dates .what span.tag{display:inline-block;background:var(--tan);color:#231d17;font-size:13px;font-weight:600;padding:2px 8px;border-radius:4px;margin:0 6px 6px 0}
+.dates .what span.tag.o{background:transparent;border:1px solid var(--tan-d);color:var(--tan-d)}
+.dates .seats{font-weight:600;white-space:nowrap;text-align:right}
+.dates .seats small{display:block;font-weight:400;color:var(--soft);font-size:14px}
+.dates .full-up{color:var(--soft)}
+.dates li .btn{justify-content:center}
+.dates .walk{text-align:center;font-weight:600;color:var(--tan-d)}
+.none{margin-top:24px;padding:20px;border-radius:8px;background:var(--bg);border:1px solid var(--line)}
+.steps3{grid-template-columns:repeat(3,minmax(0,1fr))}
+.faq{margin-top:32px;border-top:3px solid var(--ink)}
+.faq details{border-bottom:1px solid var(--line)}
+.faq summary{cursor:pointer;list-style:none;display:flex;justify-content:space-between;gap:16px;padding:18px 0;font-family:"Inter Tight",Arial,sans-serif;font-weight:800;font-size:20px;letter-spacing:-.015em;line-height:1.2}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";color:var(--tan);font-size:26px;line-height:.9}
+.faq details[open] summary::after{content:"–"}
+.faq p{color:var(--soft);margin:0 0 18px;max-width:65ch}
+
+@media(max-width:900px){
+.ahero .wrap,.teamfmt{grid-template-columns:minmax(0,1fr)}.ahero figure{aspect-ratio:4/3}
+.offers,.offers.two,.chal{grid-template-columns:minmax(0,1fr)}
+.ladder{grid-template-columns:minmax(0,1fr)}.ladder li{min-height:0!important}
+.arrowline{display:none}
+.dates li{grid-template-columns:minmax(0,1fr) auto}.dates .what{grid-column:1/-1;grid-row:2}.dates li .btn,.dates .walk{grid-column:1/-1}}
+@media(max-width:600px){.steps3,.open{grid-template-columns:minmax(0,1fr)}}
+.chal.q{grid-template-columns:repeat(4,minmax(0,1fr))}
+@media(max-width:900px){.chal.q{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:600px){.chal.q{grid-template-columns:minmax(0,1fr)}}
+.vouch article{display:flex;flex-direction:column}
+.vouch .aud{margin-bottom:6px}
+.vouch .price{margin-top:auto;padding-top:12px}
+.actd>summary{display:none}
+.offer .price{margin-top:auto;padding-top:14px}
+.calmore{margin-top:16px}
+@media(max-width:600px){.actd{border-top:1px solid var(--line);margin-top:4px}.actd>summary{display:flex;align-items:center;justify-content:space-between;min-height:48px;cursor:pointer;list-style:none;font-weight:600;font-size:15px}.actd>summary::-webkit-details-marker{display:none}.actd>summary::after{content:"+";color:var(--tan-d);font-size:22px}.actd[open]>summary::after{content:"–"}}
+</style>
+</head>
+<body>
+<header>
+ <div class="hd">
+  <a class="logo" href="index.html" aria-label="Lemnocracy, home page">
+   <img src="../pumn.svg" alt="" width="251" height="324">
+   <span class="wm" aria-hidden="true">Le<br>mno<br>cra<br>cy</span>
+  </a>
+  <nav id="nav" aria-label="Sections"><ul>
+   <li><a href="index.html#servicii">Services</a></li>
+   <li><a href="index.html#lucrari">Work</a></li>
+   <li><a href="index.html#cum">How we work</a></li>
+   <li><a href="ateliere.html" aria-current="page">Workshops</a></li>
+   <li><a href="index.html#contact">Contact</a></li>
+  </ul></nav>
+  <span class="lang"><a href="../ateliere.html" hreflang="ro" lang="ro">RO</a><b aria-current="true">EN</b></span>
+  <a class="btn b-red" href="#rezerva">Book a spot</a>
+<button class="menu" type="button" aria-expanded="false" aria-controls="nav" aria-label="Menu"><span></span><span></span><span></span></button>
+ </div>
+</header>
+
+<main id="top">
+<section class="ahero" aria-labelledby="h1">
+ <div class="wrap">
+  <div>
+   <h1 id="h1">Hands on wood.</h1>
+   <p class="sub">Workshops for kids, teens, adults and teams. In English, too.</p>
+   <p class="lead">We start very simple and climb, step by step, to semi-complex. You begin with a pre-cut kit, done on the spot in half an hour. Then a workshop of a few hours. And if you get hooked, you build a real piece over several rounds.</p>
+   <div class="cta">
+    <a class="btn b-red" href="#trepte">See the levels</a>
+    <a class="btn b-line" href="#calendar">Calendar</a>
+   </div>
+   <div class="chips" role="navigation" aria-label="Who it's for"><a href="#copii">Kids</a><a href="#parinte-copil">Parent and child</a><a href="#adulti">Teens and adults</a><a href="#echipe">Groups and teams</a><a href="#calendar">Open hours</a><a href="#vouchere">Vouchers</a></div>
+  </div>
+  <figure><img src="../poze/proces-lemn.jpg" alt="Wooden beams stacked in the workshop, with a cup on top" width="734" height="1100"><figcaption>Coffee included. For grown-ups.</figcaption></figure>
+ </div>
+</section>
+
+<section class="band work" id="trepte" aria-labelledby="h-tr">
+ <div class="wrap">
+  <h2 id="h-tr">Three levels, from very simple to semi-complex</h2>
+  <p class="lead" style="margin-top:14px">Each level takes a little more time and teaches you a little more. You don't have to start at the bottom, but it's the easiest way.</p>
+  <ol class="ladder">
+   <li><span class="lv">Level 1 · very simple</span><h3>Drop-in</h3><p>No booking. Pick a pre-cut kit, put it together, paint it and take it home.</p><span class="k">20–60 minutes</span></li>
+   <li><span class="lv">Level 2 · simple</span><h3>One session</h3><p>A booked workshop in a small group. One object, started and finished on the same day.</p><span class="k">2–3 hours</span></li>
+   <li><span class="lv">Level 3 · semi-complex</span><h3>In rounds</h3><p>A bigger piece, built over 2 or 3 rounds. Between rounds it waits for you on the workshop shelf, with your name on it.</p><span class="k">2–3 meetings</span></li>
+  </ol>
+  <div class="arrowline" aria-hidden="true"><span>very simple</span><span></span><span>semi-complex</span></div>
+  <p class="teamnote"><b>For groups and teams</b> we have separate formats: <a href="#grupuri">quests</a> for friends and birthdays, <a href="#firme">challenges</a> for companies.</p>
+ </div>
+</section>
+
+<section class="band" id="copii" aria-labelledby="h-c">
+ <div class="wrap">
+  <img class="ilu" src="../ilustratii/masinuta.svg" alt="" width="200" height="160"><h2 id="h-c">Kids</h2>
+  <p class="lead" style="margin-top:14px">No cutting tools. The parts come pre-cut on CNC and laser machines, and the kids pop them out of the board, fit them together, glue, sand and paint.</p>
+  <div class="offers">
+   <article class="offer">
+    <span class="lvl"><span class="meter" aria-hidden="true"><i class="on"></i><i></i><i></i></span>Level 1 · very simple</span>
+    <h3>Drop-in</h3>
+    <p class="how">Come during open hours, between 4 and 6 pm, and pick a kit. No booking.</p>
+    <ul class="facts2"><li>20–45 min</li><li>paint included</li></ul>
+    <details class="actd"><summary>What you'll build</summary><ul class="acts">
+     <li><b>The little car</b><span>Parts popped out of the board, wheels on axles, two colours of your choice.</span></li>
+     <li><b>The slot-together animal</b><span>A 3D animal that fits together without a single drop of glue.</span></li>
+     <li><b>The treasure box</b><span>Four walls, a sliding lid and a place for secrets.</span></li>
+     <li><b>Seasonal ornaments</b><span>Little trees, snowflakes and hearts to paint and hang.</span></li>
+    </ul></details>
+    <p class="price">45–70 lei<small>per kit, depending on the model</small></p>
+   </article>
+   <article class="offer">
+    <span class="lvl"><span class="meter" aria-hidden="true"><i class="on"></i><i class="on"></i><i></i></span>Level 2 · simple</span>
+    <h3>One session</h3>
+    <p class="how">A booked group workshop. We build, then we test what we built.</p>
+    <ul class="facts2"><li>2 hours</li><li>max. 8 kids</li></ul>
+    <details class="actd"><summary>What you'll build</summary><ul class="acts">
+     <li><b>The rubber-band boat</b><span>Build it, wind the band and race it in the water tank.</span></li>
+     <li><b>The catapult</b><span>Assemble, adjust, then a paper-ball throwing contest.</span></li>
+     <li><b>The xylophone</b><span>The bars come tuned, you build the frame. Then, a concert.</span></li>
+     <li><b>The kite</b><span>Slats tied with string, fabric and a long tail. In spring.</span></li>
+    </ul></details>
+    <p class="price">120 lei<small>per child, materials included</small></p>
+   </article>
+   <article class="offer">
+    <span class="lvl"><span class="meter" aria-hidden="true"><i class="on"></i><i class="on"></i><i class="on"></i></span>Level 3 · semi-complex</span>
+    <h3>In rounds</h3>
+    <p class="how">One big piece, in two rounds. In between, it stays on our shelf.</p>
+    <ul class="facts2"><li>2 × 2 hours</li><li>max. 8 kids</li></ul>
+    <details class="actd"><summary>What you'll build</summary><ul class="acts">
+     <li><b>The doll's house</b><span class="tur"><em>Round 1:</em> assembly · <em>Round 2:</em> paint and furniture</span></li>
+     <li><b>The garage with ramps</b><span class="tur"><em>Round 1:</em> floors and ramps · <em>Round 2:</em> colours and road signs</span></li>
+     <li><b>The bird feeder</b><span class="tur"><em>Round 1:</em> assembly · <em>Round 2:</em> paint and the hanging string</span></li>
+    </ul></details>
+    <p class="price">220 lei<small>per child, both rounds</small></p>
+   </article>
+  </div>
+  <p class="ages"><b>Ages:</b> 4–6 with a parent alongside · 7–12 on their own. Parents can stay in the workshop or on the terrace.</p>
+
+  <div class="subsec" id="parinte-copil">
+   <span class="aud">Together · kids from 4</span>
+   <img class="ilu" src="../ilustratii/casuta.svg" alt="" width="200" height="160"><h3>Parent and child, at the same bench</h3>
+   <p class="how">No terrace for you this time. You both work on the same piece: the child assembles and paints, the parent holds, measures and tightens the screws. For 4–6 year olds, this is how we always work.</p>
+   <div class="chal q">
+    <article><h3>The birdhouse</h3><p>One holds, the other hammers. Come spring, someone moves in.</p><span class="t">building · painting</span></article>
+    <article><h3>The kid's shelf</h3><p>The child picks the colours, the parent holds the level. It stays in their room.</p><span class="t">measuring · fitting</span></article>
+    <article><h3>The first toolbox</h3><p>A box with a handle and the child's name on the lid. Small tools included.</p><span class="t">joints · finishing</span></article>
+    <article><h3>The train with carriages</h3><p>The child makes the engine. The carriages are up for negotiation.</p><span class="t">assembly · play</span></article>
+   </div>
+   <div class="grpbar">
+    <ul class="facts2"><li>2 hours</li><li>one child and one adult</li><li>kids from 4</li><li>see the calendar</li></ul>
+    <p class="price">180 lei<small>per pair, materials included</small></p>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="band work" id="adulti" aria-labelledby="h-a">
+ <div class="wrap">
+  <img class="ilu" src="../ilustratii/scaunel.svg" alt="" width="200" height="160"><h2 id="h-a">Teens and adults</h2>
+  <p class="lead" style="margin-top:14px">From finishing a pre-cut object to a piece of furniture you'll use for years. The more often you come back, the more you work with real tools.</p>
+  <div class="offers">
+   <article class="offer">
+    <span class="lvl"><span class="meter" aria-hidden="true"><i class="on"></i><i></i><i></i></span>Level 1 · very simple</span>
+    <h3>Drop-in</h3>
+    <p class="how">Come during open hours, between 6 and 8 pm. Coffee is included, your phone stays in your pocket.</p>
+    <ul class="facts2"><li>30–60 min</li><li>no booking</li></ul>
+    <details class="actd"><summary>What you'll build</summary><ul class="acts">
+     <li><b>Coasters</b><span>A set of four, sanded and oiled.</span></li>
+     <li><b>The spatula</b><span>It comes already shaped. You give it the smoothness and the oil.</span></li>
+     <li><b>The small chopping board</b><span>Round the edges, sand, oil. Use it from tomorrow.</span></li>
+    </ul></details>
+    <p class="price">60–90 lei<small>depending on the object</small></p>
+   </article>
+   <article class="offer">
+    <span class="lvl"><span class="meter" aria-hidden="true"><i class="on"></i><i class="on"></i><i></i></span>Level 2 · simple</span>
+    <h3>One session</h3>
+    <p class="how">An evening in the workshop. You measure, cut, sand and finish a whole object.</p>
+    <ul class="facts2"><li>3 hours</li><li>max. 6 people</li></ul>
+    <details class="actd"><summary>What you'll build</summary><ul class="acts">
+     <li><b>The phone stand</b><span>Three parts and a good angle for video calls.</span></li>
+     <li><b>The chopping board from scratch</b><span>From rough plank to oiled wood.</span></li>
+     <li><b>The key rack</b><span>So you stop hunting for them in the morning.</span></li>
+     <li><b>The small wall shelf</b><span>Your first real joint.</span></li>
+    </ul></details>
+    <p class="price">220 lei<small>per person, materials included</small></p>
+   </article>
+   <article class="offer">
+    <span class="lvl"><span class="meter" aria-hidden="true"><i class="on"></i><i class="on"></i><i class="on"></i></span>Level 3 · semi-complex</span>
+    <h3>In rounds</h3>
+    <p class="how">The whole journey of a piece: measuring, cutting, gluing, sanding, finishing. Three rounds, and this time you build the candidate.</p>
+    <ul class="facts2"><li>2–3 × 3 hours</li><li>max. 6 people</li></ul>
+    <details class="actd"><summary>What you'll build</summary><ul class="acts">
+     <li><b>The stool</b><span class="tur"><em>Round 1:</em> measuring and cutting · <em>Round 2:</em> gluing · <em>Round 3:</em> sanding and finishing</span></li>
+     <li><b>The dovetail box</b><span class="tur"><em>Round 1:</em> marking and cutting the joints · <em>Round 2:</em> gluing and finishing</span></li>
+     <li><b>The footstool</b><span class="tur"><em>Round 1:</em> legs and frame · <em>Round 2:</em> top, sanding, oil</span></li>
+    </ul></details>
+    <p class="price">450–650 lei<small>all rounds, depending on the piece</small></p>
+   </article>
+  </div>
+  <p class="ages"><b>Teens, 13–17:</b> work alongside adults, with a parent's consent. Power tools only with one of us right beside them. Coffee becomes tea.</p>
+  <p class="ages"><b>Workshop card:</b> every session gets a stamp. After three objects, you get a free workshop evening, with tools and advice.</p>
+ </div>
+</section>
+
+<section class="band" id="echipe" aria-labelledby="h-e">
+ <div class="wrap">
+  <img class="ilu" src="../ilustratii/turn.svg" alt="" width="200" height="160"><h2 id="h-e">Groups and teams</h2>
+  <p class="lead" style="margin-top:14px">Two different formats for different needs. For friends and birthdays, workshop quests with a stopwatch and a prize. For companies, challenges with a hidden flaw, designed around what the team wants to practise.</p>
+
+  <div class="subsec" id="grupuri">
+   <span class="aud">Friends, birthdays, a quest for your big day</span>
+   <h3>Groups: workshop quests</h3>
+   <p class="how">Small teams, stopwatch running, the first to finish or the best build wins. Everyone goes home with an engraved wooden medal.</p>
+   <div class="chal q">
+    <article><h3>Escape the workshop</h3><p>The key is in a box, the box has a code, and the code is hidden in the wood. You have 60 minutes.</p><span class="t">logic · wooden mechanisms</span></article>
+    <article><h3>The bridge that holds</h3><p>Slats, string and two tables. The bridge that holds the most water bottles wins.</p><span class="t">building · contest</span></article>
+    <article><h3>The tower</h3><p>Counted pieces, limited time. The tallest tower still standing after 30 seconds.</p><span class="t">balance · strategy</span></article>
+    <article><h3>Mini golf</h3><p>Each team builds a course. Then, a tournament on all of them.</p><span class="t">building · tournament</span></article>
+   </div>
+   <div class="grpbar">
+    <ul class="facts2"><li>8–16 people</li><li>3 hours</li><li>ages 8 and up</li><li>birthdays on Saturdays, from 11</li></ul>
+    <p class="price">from 250 lei<small>per person</small></p>
+   </div>
+  </div>
+
+  <div class="subsec" id="firme">
+   <span class="aud">Corporate team building</span>
+   <h3>Company teams: challenges</h3>
+   <p class="how">Every challenge has a hidden flaw. We won't tell you which. The team's job is to notice it, say it out loud and ask for help in time. Challenges are chosen around what the team wants to practise: communication, feedback, asking for help.</p>
+   <div class="chal">
+    <article><h3>The crooked frame</h3><p>Four sides, four right angles. In theory.</p><span class="t">attention to detail · speaking up</span></article>
+    <article><h3>The almost-right plan</h3><p>The drawing is clear and every measurement is there. Almost all of them correct.</p><span class="t">checking before building</span></article>
+    <article><h3>The missing piece</h3><p>You have everything you need. Or almost everything.</p><span class="t">collaboration between teams</span></article>
+    <article><h3>Meet in the middle</h3><p>Two teams, one bench, half each. They meet to the millimetre, or not at all.</p><span class="t">communication · shared reference</span></article>
+    <article><h3>The client changes their mind</h3><p>The brief is final. Until halfway through the workshop.</p><span class="t">adapting to change</span></article>
+    <article><h3>The blind builder</h3><p>One sees the plan, the other holds the pieces. The rest is communication.</p><span class="t">clear instructions · trust</span></article>
+   </div>
+   <div class="teamfmt">
+    <div>
+     <h3>How it works</h3>
+     <ol>
+      <li>Briefing with HR: we agree what the team will practise and choose the challenges.</li>
+      <li>In the workshop, each team gets a challenge and the parts ready to go. Help is available, but it costs: tokens or minutes.</li>
+      <li>At the end, the teams' pieces join into a single object that stays at the office.</li>
+      <li>Debriefing: when you spotted the flaw, who said it first and why you waited.</li>
+     </ol>
+    </div>
+    <div class="brief">
+     <h3>Briefing and debriefing, done properly</h3>
+     <p>Virgil holds a degree in psychology from the University of Bucharest and has a background in human resources. Before the workshop, we agree with you what the team wants to practise. At the end, he leads the conversation about what happened at the bench. In wood, as in teams, small mistakes are easy to spot if you know where to look. Sessions run in English or Romanian.</p>
+    </div>
+   </div>
+   <div class="grpbar">
+    <ul class="facts2"><li>from 8 people</li><li>3–4 hours</li><li>in the workshop</li><li>in English or Romanian</li><li>optional: gifts engraved with your logo</li></ul>
+    <p class="price">On request<small>based on goals and team size</small></p>
+   </div>
+  </div>
+  <p class="ages">Hand tools and parts prepared in advance. No experience needed, just sharp eyes.</p>
+ </div>
+</section>
+
+<section class="band work" id="calendar" aria-labelledby="h-d">
+ <div class="wrap">
+  <h2 id="h-d">Open hours and calendar</h2>
+  <p class="lead" style="margin-top:14px">On days without booked groups or themed workshops, the workshop is open for Drop-in. Just come by, no booking needed.</p>
+  <div class="open">
+   <div><b>4–6 pm</b><span>kids, with Drop-in kits</span></div>
+   <div><b>6–8 pm</b><span>teens and adults, with Drop-in kits</span></div>
+  </div>
+  <ol class="dates" id="dates"></ol>
+  <div class="none"><b>None of the dates work for you?</b> Tell us the day and how many people, and we'll set up a group. Birthdays usually happen on Saturdays, from 11.</div>
+ </div>
+</section>
+
+<section class="band" id="cum-rezervi" aria-labelledby="h-r">
+ <div class="wrap">
+  <h2 id="h-r">How to get to the bench</h2>
+  <ol class="steps steps3">
+   <li><b>Drop-in</b><span>No booking. Come on an open day and pick your kit.</span></li>
+   <li><b>One session or In rounds</b><span>Message us on WhatsApp with your name and how many spots you want. We confirm the spots and how to pay.</span></li>
+   <li><b>Groups and teams</b><span>Tell us how many you are and which date suits you. For companies, we agree the goals together, then send you a proposal.</span></li>
+  </ol>
+ </div>
+</section>
+
+<section class="band work" id="intrebari" aria-labelledby="h-q">
+ <div class="wrap">
+  <h2 id="h-q">Questions before you come</h2>
+  <div class="faq">
+   <details><summary>Do the workshops run in English?</summary><p>Yes. Virgil runs every format in English or Romanian, and mixed groups are fine too. Just tell us when you book.</p></details>
+   <details><summary>Do I need any experience?</summary><p>None at all. That's why we start very simple. Level 1 asks for nothing but your hands. By Level 3 you'll have a few objects behind you and know what you're doing.</p></details>
+   <details><summary>Is it safe for kids?</summary><p>Kids don't use cutting tools. The parts come pre-cut on CNC and laser machines, and the kids fit, glue, sand and paint them, always under our eye.</p></details>
+   <details><summary>What happens between rounds?</summary><p>Your piece sits on the workshop shelf with your name on it. No one else gets a vote, and no one touches it before the next round.</p></details>
+   <details><summary>Can parents stay?</summary><p>Yes. At kids' workshops, parents can stay in the workshop or step out onto the Fabrica Club terrace, right by the door and open during the day, not just at night. You can order coffee straight to the workshop. You have a coffee, the kids do the work. For two hours at least, the roles are reversed. At Parent and child there's no escape: you work together.</p></details>
+   <details><summary>Can I take a kit home?</summary><p>Yes. Drop-in kits can also go home with you, packed with the safety gear. The instructions are in the box, the sawdust stays with you.</p></details>
+   <details><summary>What should I wear?</summary><p>Something you don't mind getting sawdust or paint on, and closed shoes. We have the aprons.</p></details>
+   <details><summary>Do you do birthdays or private groups?</summary><p>Yes. Most happen on Saturdays, from 11. Tell us the date, the ages and how many people, and we'll choose together what you build.</p></details>
+  </div>
+ </div>
+</section>
+
+<section class="band" id="vouchere" aria-labelledby="h-v">
+ <div class="wrap">
+  <img class="ilu" src="../ilustratii/cadou.svg" alt="" width="200" height="160"><h2 id="h-v">Wood to go: gift vouchers</h2>
+  <p class="lead" style="margin-top:14px">A gift that doesn't sit on a shelf, it builds one. You choose the workshop or the amount, and we send you the voucher with a unique code, ready to pass on.</p>
+  <div class="chal q vouch">
+   <article><span class="aud">Any amount</span><h3>Any amount, for anything</h3><p>Use it for any workshop or kit, in one visit or several, until the amount runs out.</p><p class="price">100 / 200 / 300 lei<small>or an amount of your choice</small></p></article>
+   <article><span class="aud">Adults · Level 2</span><h3>An evening in the workshop</h3><p>A 3-hour session, with the object of your choice: chopping board, key rack or small shelf.</p><p class="price">220 lei<small>per person</small></p></article>
+   <article><span class="aud">Adults · Level 3</span><h3>The stool in three rounds</h3><p>Three rounds, one winner: whoever receives it.</p><p class="price">650 lei<small>all three rounds</small></p></article>
+   <article><span class="aud">Together</span><h3>Parent and child</h3><p>Two hours at the same bench, for a child from 4 and an adult.</p><p class="price">180 lei<small>per pair</small></p></article>
+  </div>
+  <div class="grpbar">
+   <ul class="facts2"><li>valid for 6 months</li><li>unique code</li><li>PDF instantly or printed card</li><li>can be passed on</li></ul>
+   <a class="btn b-red" id="vbtn" href="#" target="_blank" rel="noopener">Order on WhatsApp</a>
+  </div>
+  <div class="none"><b>For Christmas:</b> the PDF arrives right after payment. For a printed card to collect from the workshop, order by 22 December.</div>
+  <p class="ages">Whoever receives the voucher messages us with the code and picks a date from the calendar. Vouchers can't be exchanged for cash, and any price difference is paid at the workshop.</p>
+ </div>
+</section>
+
+<section class="band contact" id="rezerva" aria-labelledby="h-k">
+ <div class="wrap">
+  <div>
+   <h2 id="h-k">Book a spot</h2>
+   <p class="lead" style="margin-top:14px">Drop-in needs no booking. For One session, In rounds, teams and birthdays, message us on WhatsApp or call.</p>
+   <a class="tel" href="tel:+40793388199">+40 793 388 199</a>
+   <dl>
+    <dt>You'll talk to</dt><dd>Virgil, in English or Romanian</dd>
+    <dt>Phone</dt><dd>+40 793 388 199, call or WhatsApp</dd>
+    <dt>Email</dt><dd><a href="mailto:contact@lemnocracy.ro">contact@lemnocracy.ro</a></dd>
+    <dt>Workshop</dt><dd>Fabrica Club courtyard, Str. 11 Iunie nr. 50, Bucharest</dd>
+   </dl>
+  </div>
+  <form id="f" novalidate>
+   <label>Name<input id="f-nume" autocomplete="name"></label>
+   <label>How many people?<input id="f-nr" inputmode="numeric"></label>
+   <label class="full">Which workshop?
+    <select id="f-tip"></select>
+   </label>
+   <label class="full">Details<textarea id="f-msg" placeholder="Kids' ages, preferred date, what you'd like to build"></textarea></label>
+   <div class="full" style="display:flex;flex-wrap:wrap;gap:12px;align-items:center">
+    <button class="btn b-red" type="submit">Send on WhatsApp</button>
+    <p class="fnote">This opens a chat with the message already written.</p>
+   </div>
+  </form>
+ </div>
+</section>
+</main>
+<footer><div class="wrap"><span class="logo"><img src="../pumn.svg" alt="" width="251" height="324" loading="lazy"><span class="wm">Le<br>mno<br>cra<br>cy</span></span><span><span lang="ro">Lemnul la putere</span> · Made new. Made good again. Made together.</span><span>+40 793 388 199 · <a href="mailto:contact@lemnocracy.ro">contact@lemnocracy.ro</a></span></div></footer>
+
+<script>
+{
+ // CALENDAR (English). Keep the dates in sync with ../ateliere.html.
+ // Open hours: [date YYYY-MM-DD, day shown, time, 'deschis']
+ // Booked workshop: [date, day shown, time, audience, level, title, description, spots left, spots total, price]
+ const cal=[
+  ['2026-12-16','Wednesday, 16 December','4–8 pm','deschis'],
+  ['2026-12-19','Saturday, 19 December','11 am–1 pm','Kids, 7–12','One session','The rubber-band boat','We build it, then test it in the water tank.',5,8,'120 lei'],
+  ['2027-01-06','Wednesday, 6 January','4–8 pm','deschis'],
+  ['2027-01-07','Thursday, 7 January','6–9 pm','Adults','Round 1 of 3','The stool','Measuring and cutting. Round 2 on 14 January, round 3 on 21 January.',2,6,'650 lei'],
+  ['2027-01-09','Saturday, 9 January','11 am–1 pm','Kids, 7–12','Round 1 of 2','The doll\'s house','Assembly. Round 2 on 16 January: paint and furniture.',0,8,'220 lei'],
+  ['2027-01-13','Wednesday, 13 January','4–8 pm','deschis']
+ ];
+ const wa=t=>'https://wa.me/40793388199?text='+encodeURIComponent(t);
+ document.getElementById('vbtn').href=wa('Hello, I\'d like a Lemnocracy gift voucher.\nType: \nFor: \nPDF or printed: ');
+ const today=new Date().toISOString().slice(0,10);
+ const next=cal.filter(d=>d[0]>=today);
+ const ol=document.getElementById('dates');
+ ol.innerHTML=next.map(d=>{
+  if(d[3]==='deschis'){const [,zi,ora]=d;return `<li>
+   <div class="when"><b>${zi}</b><span>${ora}</span></div>
+   <div class="what"><span class="tag o">Open hours</span><b>Drop-in</b><span>Kids 4–6 pm, teens and adults 6–8 pm. Pick a kit and get going.</span></div>
+   <div class="seats">No booking<small>kits 45–90 lei</small></div>
+   <span class="walk">Just come by</span></li>`}
+  const [,zi,ora,pub,tr,t,desc,liber,total,pret]=d;
+  return `<li>
+   <div class="when"><b>${zi}</b><span>${ora}</span></div>
+   <div class="what"><span class="tag">${pub}</span><span class="tag o">${tr}</span><b>${t}</b><span>${desc}</span></div>
+   <div class="seats ${liber?'':'full-up'}">${liber?`${liber} of ${total} spots left`:'Full'}<small>${pret}</small></div>
+   ${liber?`<a class="btn b-red" href="${wa(`Hello, I'd like to book “${t}” (${tr.toLowerCase()}) on ${zi}, ${ora.split('–')[0]}.`)}" target="_blank" rel="noopener">Book</a>`:`<a class="btn b-line" href="${wa(`Hello, “${t}” on ${zi} is full. Could you put me on the waiting list?`)}" target="_blank" rel="noopener">Waiting list</a>`}
+  </li>`}).join('');
+ if(!next.length)ol.hidden=true;
+ if(next.length>4){[...ol.children].slice(4).forEach(li=>li.hidden=true);const mb=document.createElement('button');mb.type='button';mb.className='btn b-line calmore';mb.textContent='More dates';mb.onclick=()=>{[...ol.children].forEach(li=>li.hidden=false);mb.remove()};ol.after(mb);}
+ document.querySelectorAll('.actd').forEach(d=>{if(innerWidth>600)d.open=true});
+
+ const sel=document.getElementById('f-tip');
+ const dated=next.filter(d=>d[3]!=='deschis'&&d[7]).map(d=>`${d[5]}, ${d[4].toLowerCase()} (${d[1]})`);
+ const grp=(l,o)=>`<optgroup label="${l}">${o.map(x=>`<option>${x}</option>`).join('')}</optgroup>`;
+ sel.innerHTML=(dated.length?grp('From the calendar',dated):'')+
+  grp('Kids',['Kids · One session','Kids · In rounds','Parent and child'])+
+  grp('Teens and adults',['Adults · One session','Adults · In rounds','Teens · One session'])+
+  grp('Groups and teams',['Group or birthday · Quest','Company team building','Private kids\' workshop'])+
+  grp('Gift',['Gift voucher']);
+
+ document.getElementById('f').addEventListener('submit',e=>{
+  e.preventDefault();
+  const v=id=>document.getElementById(id).value.trim();
+  const lines=['Hello, I\'m writing from the Lemnocracy workshops page (English).',
+   v('f-nume')&&('Name: '+v('f-nume')),
+   'Workshop: '+v('f-tip'),
+   v('f-nr')&&('People: '+v('f-nr')),
+   v('f-msg')&&('Details: '+v('f-msg'))].filter(Boolean);
+  const a=document.createElement('a');a.href=wa(lines.join('\n'));a.target='_blank';a.rel='noopener';
+  document.body.appendChild(a);a.click();a.remove();
+ });
+}
+</script>
+<script>{const b=document.querySelector('.menu'),n=document.getElementById('nav');const set=o=>{b.setAttribute('aria-expanded',o);n.classList.toggle('open',o)};b.onclick=()=>set(b.getAttribute('aria-expanded')!=='true');n.addEventListener('click',e=>{if(e.target.closest('a'))set(false)})}</script>
+</body>
+</html>
