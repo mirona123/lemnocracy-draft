@@ -198,9 +198,7 @@ form{grid-template-columns:minmax(0,1fr)}
 .contact dd a,footer a{color:inherit;text-decoration-color:var(--tan);text-underline-offset:3px}
 .contact dd a:hover,footer a:hover{color:var(--tan)}
 
-/* Lexend Giga: logo text, subtitluri, etichete (varianta mixtă) */
-body .wm{font-family:"Lexend Giga",Arial,sans-serif;font-weight:400;font-size:16px;letter-spacing:.06em;text-transform:uppercase;line-height:1}
-body .wm br{display:none}
+/* Lexend Giga: subtitluri și etichete (varianta mixtă) */
 body .hero .sub,body .ahero .sub{font-family:"Lexend Giga",Arial,sans-serif;font-weight:400;text-transform:uppercase;letter-spacing:.14em;font-size:clamp(10.5px,1vw,13.5px);line-height:1.6;color:var(--ink);margin-top:18px;text-wrap:balance}
 body .lv,body .lvl,body .aud,body .tag,body dt{font-family:"Lexend Giga",Arial,sans-serif;font-weight:400;text-transform:uppercase;letter-spacing:.1em;font-size:11.5px}
 body .facts b{font-family:"Lexend Giga",Arial,sans-serif;font-weight:400;text-transform:uppercase;letter-spacing:.12em;font-size:13px;margin-bottom:4px}
