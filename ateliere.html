@@ -6,9 +6,6 @@
 <meta name="robots" content="noindex, nofollow">
 <title>Ateliere de tâmplărie · Lemnocracy</title>
 <meta name="description" content="Ateliere de tâmplărie pentru copii, adolescenți, adulți și echipe, în curtea Fabrica Club, București. De la kituri gata tăiate, făcute pe loc, la piese construite în mai multe tururi.">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Arimo:wght@700&family=Inter+Tight:wght@700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 <link rel="icon" href="pumn.svg" type="image/svg+xml">
 <link rel="stylesheet" href="site.css">
 <style>
@@ -120,6 +117,9 @@
 .chal.q{grid-template-columns:repeat(4,minmax(0,1fr))}
 @media(max-width:900px){.chal.q{grid-template-columns:repeat(2,minmax(0,1fr))}}
 @media(max-width:600px){.chal.q{grid-template-columns:minmax(0,1fr)}}
+.vouch article{display:flex;flex-direction:column}
+.vouch .aud{margin-bottom:6px}
+.vouch .price{margin-top:auto;padding-top:12px}
 </style>
 </head>
 <body>
@@ -151,7 +151,7 @@
     <a class="btn b-red" href="#trepte">Vezi treptele</a>
     <a class="btn b-line" href="#calendar">Calendar</a>
    </div>
-   <div class="chips" role="navigation" aria-label="Pentru cine"><a href="#copii">Copii</a><a href="#parinte-copil">Părinte și copil</a><a href="#adulti">Adolescenți și adulți</a><a href="#echipe">Grupuri și echipe</a><a href="#calendar">Program deschis</a></div>
+   <div class="chips" role="navigation" aria-label="Pentru cine"><a href="#copii">Copii</a><a href="#parinte-copil">Părinte și copil</a><a href="#adulti">Adolescenți și adulți</a><a href="#echipe">Grupuri și echipe</a><a href="#calendar">Program deschis</a><a href="#vouchere">Vouchere</a></div>
   </div>
   <figure><img src="poze/proces-lemn.jpg" alt="Grinzi de lemn stivuite în atelier, cu o ceașcă deasupra" width="734" height="1100"><figcaption>Cafeaua e inclusă. La adulți.</figcaption></figure>
  </div>
@@ -379,6 +379,25 @@
  </div>
 </section>
 
+<section class="band" id="vouchere" aria-labelledby="h-v">
+ <div class="wrap">
+  <h2 id="h-v">Lemn la pachet: vouchere cadou</h2>
+  <p class="lead" style="margin-top:14px">Un cadou care nu stă pe raft, ci îl construiește. Alegi atelierul sau suma, iar noi îți trimitem voucherul cu un cod unic, gata de dat mai departe.</p>
+  <div class="chal q vouch">
+   <article><span class="aud">Valoric</span><h3>Oricât, pentru orice</h3><p>Se folosește la orice atelier sau kit, într-una sau mai multe vizite, până se termină suma.</p><p class="price">100 / 200 / 300 lei<small>sau o sumă la alegere</small></p></article>
+   <article><span class="aud">Adulți · Treapta 2</span><h3>O seară în atelier</h3><p>O sesiune de 3 ore, cu obiectul la alegere: tocător, suport de chei sau raft mic.</p><p class="price">220 lei<small>de persoană</small></p></article>
+   <article><span class="aud">Adulți · Treapta 3</span><h3>Scăunelul în trei tururi</h3><p>Trei tururi, un singur câștigător: cel care îl primește.</p><p class="price">650 lei<small>toate cele trei tururi</small></p></article>
+   <article><span class="aud">Activitate comună</span><h3>Părinte și copil</h3><p>Două ore la același banc, pentru un copil de la 4 ani și un adult.</p><p class="price">180 lei<small>de pereche</small></p></article>
+  </div>
+  <div class="grpbar">
+   <ul class="facts2"><li>valabil 6 luni</li><li>cod unic</li><li>PDF pe loc sau tipărit pe carton</li><li>se poate da mai departe</li></ul>
+   <a class="btn b-red" href="https://wa.me/40793388199?text=Bun%C4%83%20ziua%2C%20a%C8%99%20vrea%20un%20voucher%20cadou%20Lemnocracy.%0ATipul%3A%20%0APentru%3A%20%0A%C3%8El%20vreau%20ca%20PDF%20%2F%20tip%C4%83rit%3A%20" target="_blank" rel="noopener">Comandă pe WhatsApp</a>
+  </div>
+  <div class="none"><b>Pentru Crăciun:</b> PDF-ul vine pe loc, după plată. Varianta tipărită o ridici de la atelier, dacă o comanzi până pe 22 decembrie.</div>
+  <p class="ages">Cine primește voucherul ne scrie cu codul și își alege data din calendar. Voucherul nu se transformă în bani, iar diferența de preț se plătește la atelier.</p>
+ </div>
+</section>
+
 <section class="band contact" id="rezerva" aria-labelledby="h-k">
  <div class="wrap">
   <div>
@@ -448,7 +467,8 @@
  sel.innerHTML=(dated.length?grp('Din calendar',dated):'')+
   grp('Copii',['Copii · O sesiune','Copii · În tururi','Părinte și copil'])+
   grp('Adolescenți și adulți',['Adulți · O sesiune','Adulți · În tururi','Adolescenți · O sesiune'])+
-  grp('Grupuri și echipe',['Grup sau aniversare · Quest','Team building de firmă','Atelier privat pentru copii']);
+  grp('Grupuri și echipe',['Grup sau aniversare · Quest','Team building de firmă','Atelier privat pentru copii'])+
+  grp('Cadou',['Voucher cadou']);
 
  document.getElementById('f').addEventListener('submit',e=>{
   e.preventDefault();
