@@ -16,7 +16,7 @@
    <img src="pumn.svg" alt="" width="251" height="324">
    <span class="wm" aria-hidden="true">Le<br>mno<br>cra<br>cy</span>
   </a>
-  <nav aria-label="Secțiuni"><ul>
+  <nav id="nav" aria-label="Secțiuni"><ul>
    <li><a href="#servicii">Servicii</a></li>
    <li><a href="#lucrari">Lucrări</a></li>
    <li><a href="#cum">Cum lucrăm</a></li>
@@ -24,6 +24,7 @@
    <li><a href="#contact">Contact</a></li>
   </ul></nav>
   <a class="btn b-red" href="#contact">Cere o evaluare</a>
+<button class="menu" type="button" aria-expanded="false" aria-controls="nav" aria-label="Meniu"><span></span><span></span><span></span></button>
  </div>
 </header>
 
@@ -31,7 +32,7 @@
 <section class="hero" aria-labelledby="h1">
  <div class="wrap">
   <div class="top">
-   <div><h1 id="h1"><span>Lemnul la putere.</span></h1><p class="sub">Lucruri noi. Piese vechi. Mâini împreună.</p></div>
+   <div><h1 id="h1"><span>Lemnul la putere.</span></h1><p class="sub"><span>Lucruri noi.</span> <span>Piese vechi. Mâini împreună.</span></p></div>
    <div>
     <p class="lead">Tâmplărie la comandă, restaurare de mobilier și ateliere cu mâinile pe lemn. Nimic din catalog, totul din atelierul din curtea Fabrica Club.</p>
     <div class="cta">
@@ -42,8 +43,8 @@
   </div>
   <div class="strip">
    <figure><img src="poze/scara.jpg" alt="Scară interioară din pin cu trepte balansate, finisată" width="560" height="1200"><figcaption>Negociere cu spațiile imposibile</figcaption></figure>
-   <figure><img src="poze/veranda.jpg" alt="Verandă din lemn lipită de casă, cu stâlpi și balustradă albe" width="1400" height="1204"><figcaption>Afară, dar acasă</figcaption></figure>
    <figure><img src="poze/raft-ceramica.jpg" alt="Raft din lemn cu margini naturale, cu boluri de ceramică lucrate manual" width="900" height="1200"><figcaption>Cere să fie atins</figcaption></figure>
+   <figure><img src="poze/veranda.jpg" alt="Verandă din lemn lipită de casă, cu stâlpi și balustradă albe" width="1400" height="1204"><figcaption>Afară, dar acasă</figcaption></figure>
   </div>
  </div>
 </section>
@@ -159,7 +160,6 @@
   ['Sub scară nu mai e loc pierdut','Un perete gol transformat în dulapuri cu uși fără mânere.',['scara-inainte','Înainte'],['scara-dupa','După']]
  ];
  const proc=[
-  ['proces-lemn','Cafea și anticipare','Înainte de prima tăietură, lemnul e doar o promisiune.','Grinzi de lemn stivuite în atelier, cu o cană deasupra'],
   ['proces-croire','Măsori de două ori','Tai o singură dată. Fiecare locaș are locul lui, la milimetru.','Patru grinzi croite, cu locașuri pentru îmbinări'],
   ['proces-imbinare','Până când se potrivește','O îmbinare bună nu se forțează. Se ajustează.','Grinzi îmbinate la structura unei pergole'],
   ['proces-forma','Lemnul își spune forma','Uneori desenul vine abia după primele așchii.','Două piese de lemn modelate în val'],
@@ -200,5 +200,6 @@
  });
 }
 </script>
+<script>{const b=document.querySelector('.menu'),n=document.getElementById('nav');const set=o=>{b.setAttribute('aria-expanded',o);n.classList.toggle('open',o)};b.onclick=()=>set(b.getAttribute('aria-expanded')!=='true');n.addEventListener('click',e=>{if(e.target.closest('a'))set(false)})}</script>
 </body>
 </html>

@@ -17,7 +17,7 @@
 .ahero figure img{width:100%;height:100%;object-fit:cover;object-position:50% 18%}
 .ahero figcaption{position:absolute;left:10px;bottom:10px;background:var(--bg);color:var(--ink);padding:6px 11px;border-radius:5px;font-size:14px;font-weight:500}
 .chips{display:flex;flex-wrap:wrap;gap:8px;margin-top:22px}
-.chips a{display:inline-flex;align-items:center;min-height:40px;padding:0 14px;border-radius:999px;border:1px solid var(--line);text-decoration:none;font-weight:600;font-size:15px}
+.chips a{display:inline-flex;align-items:center;min-height:44px;padding:0 16px;border-radius:999px;border:1px solid var(--line);text-decoration:none;font-weight:600;font-size:15px}
 .chips a:hover{border-color:var(--ink)}
 
 /* the ladder: very simple -> semi-complex */
@@ -99,7 +99,7 @@
 .dates .walk{text-align:center;font-weight:600;color:var(--tan-d)}
 .none{margin-top:24px;padding:20px;border-radius:8px;background:var(--bg);border:1px solid var(--line)}
 .steps3{grid-template-columns:repeat(3,minmax(0,1fr))}
-.faq{margin-top:32px;border-top:3px solid var(--ink);max-width:860px}
+.faq{margin-top:32px;border-top:3px solid var(--ink)}
 .faq details{border-bottom:1px solid var(--line)}
 .faq summary{cursor:pointer;list-style:none;display:flex;justify-content:space-between;gap:16px;padding:18px 0;font-family:"Inter Tight",Arial,sans-serif;font-weight:800;font-size:20px;letter-spacing:-.015em;line-height:1.2}
 .faq summary::-webkit-details-marker{display:none}
@@ -120,6 +120,10 @@
 .vouch article{display:flex;flex-direction:column}
 .vouch .aud{margin-bottom:6px}
 .vouch .price{margin-top:auto;padding-top:12px}
+.actd>summary{display:none}
+.offer .price{margin-top:auto;padding-top:14px}
+.calmore{margin-top:16px}
+@media(max-width:600px){.actd{border-top:1px solid var(--line);margin-top:4px}.actd>summary{display:flex;align-items:center;justify-content:space-between;min-height:48px;cursor:pointer;list-style:none;font-weight:600;font-size:15px}.actd>summary::-webkit-details-marker{display:none}.actd>summary::after{content:"+";color:var(--tan-d);font-size:22px}.actd[open]>summary::after{content:"–"}}
 </style>
 </head>
 <body>
@@ -129,7 +133,7 @@
    <img src="pumn.svg" alt="" width="251" height="324">
    <span class="wm" aria-hidden="true">Le<br>mno<br>cra<br>cy</span>
   </a>
-  <nav aria-label="Secțiuni"><ul>
+  <nav id="nav" aria-label="Secțiuni"><ul>
    <li><a href="index.html#servicii">Servicii</a></li>
    <li><a href="index.html#lucrari">Lucrări</a></li>
    <li><a href="index.html#cum">Cum lucrăm</a></li>
@@ -137,6 +141,7 @@
    <li><a href="index.html#contact">Contact</a></li>
   </ul></nav>
   <a class="btn b-red" href="#rezerva">Rezervă un loc</a>
+<button class="menu" type="button" aria-expanded="false" aria-controls="nav" aria-label="Meniu"><span></span><span></span><span></span></button>
  </div>
 </header>
 
@@ -181,12 +186,12 @@
     <h3>Pe loc</h3>
     <p class="how">Vii în programul deschis, între 16 și 18, și alegi un kit. Fără programare.</p>
     <ul class="facts2"><li>20–45 min</li><li>vopsea inclusă</li></ul>
-    <ul class="acts">
+    <details class="actd"><summary>Ce construiești</summary><ul class="acts">
      <li><b>Mașinuța pe roți</b><span>Piese scoase din placă, roți pe ax, două culori la alegere.</span></li>
      <li><b>Animalul din fante</b><span>Un animal 3D care se montează fără niciun strop de lipici.</span></li>
      <li><b>Cutiuța comorilor</b><span>Patru pereți, un capac glisant și un loc pentru secrete.</span></li>
      <li><b>Ornamente de sezon</b><span>Brăduți, fulgi și inimioare de pictat și de agățat.</span></li>
-    </ul>
+    </ul></details>
     <p class="price">45–70 lei<small>prețul kitului, după model</small></p>
    </article>
    <article class="offer">
@@ -194,12 +199,12 @@
     <h3>O sesiune</h3>
     <p class="how">Atelier programat, în grupă. Construim, apoi testăm ce am construit.</p>
     <ul class="facts2"><li>2 ore</li><li>max. 8 copii</li></ul>
-    <ul class="acts">
+    <details class="actd"><summary>Ce construiești</summary><ul class="acts">
      <li><b>Barca cu elastic</b><span>Se construiește, se întoarce elasticul și se testează în cuvă.</span></li>
      <li><b>Catapulta</b><span>Montaj, reglaj și concurs de aruncat ghemotoace.</span></li>
      <li><b>Xilofonul</b><span>Lamele gata acordate, cadrul îl montezi tu. Apoi, concert.</span></li>
      <li><b>Zmeul</b><span>Șipci legate cu sfoară, pânză și coadă lungă. Primăvara.</span></li>
-    </ul>
+    </ul></details>
     <p class="price">120 lei<small>de copil, materiale incluse</small></p>
    </article>
    <article class="offer">
@@ -207,11 +212,11 @@
     <h3>În tururi</h3>
     <p class="how">O piesă mare, în două tururi. Între ele, piesa stă la noi pe raft.</p>
     <ul class="facts2"><li>2 × 2 ore</li><li>max. 8 copii</li></ul>
-    <ul class="acts">
+    <details class="actd"><summary>Ce construiești</summary><ul class="acts">
      <li><b>Căsuța de păpuși</b><span class="tur"><em>Turul 1:</em> se asamblează · <em>Turul 2:</em> se vopsește și se mobilează</span></li>
      <li><b>Garajul cu rampe</b><span class="tur"><em>Turul 1:</em> etaje și rampe · <em>Turul 2:</em> culori și indicatoare</span></li>
      <li><b>Hrănitoarea de păsări</b><span class="tur"><em>Turul 1:</em> se asamblează · <em>Turul 2:</em> se vopsește și primește sfoara de agățat</span></li>
-    </ul>
+    </ul></details>
     <p class="price">220 lei<small>de copil, pentru ambele tururi</small></p>
    </article>
   </div>
@@ -245,11 +250,11 @@
     <h3>Pe loc</h3>
     <p class="how">Vii în programul deschis, între 18 și 20. Cafeaua e inclusă, telefonul stă în buzunar.</p>
     <ul class="facts2"><li>30–60 min</li><li>fără programare</li></ul>
-    <ul class="acts">
+    <details class="actd"><summary>Ce construiești</summary><ul class="acts">
      <li><b>Suporturi de pahar</b><span>Set de patru, șlefuite și unse cu ulei.</span></li>
      <li><b>Spatula</b><span>Vine gata modelată. Tu îi dai netezimea și uleiul.</span></li>
      <li><b>Tocătorul mic</b><span>Rotunjești muchiile, șlefuiești, ungi. Îl folosești de mâine.</span></li>
-    </ul>
+    </ul></details>
     <p class="price">60–90 lei<small>după obiect</small></p>
    </article>
    <article class="offer">
@@ -257,12 +262,12 @@
     <h3>O sesiune</h3>
     <p class="how">O seară în atelier. Măsori, tai, șlefuiești și finisezi un obiect întreg.</p>
     <ul class="facts2"><li>3 ore</li><li>max. 6 persoane</li></ul>
-    <ul class="acts">
+    <details class="actd"><summary>Ce construiești</summary><ul class="acts">
      <li><b>Suportul de telefon</b><span>Trei piese și un unghi bun pentru apeluri video.</span></li>
      <li><b>Tocătorul de la zero</b><span>Din scândură brută până la ulei pe lemn.</span></li>
      <li><b>Suportul de chei</b><span>Ca să nu le mai cauți dimineața.</span></li>
      <li><b>Raftul mic de perete</b><span>Prima ta îmbinare adevărată.</span></li>
-    </ul>
+    </ul></details>
     <p class="price">220 lei<small>de persoană, materiale incluse</small></p>
    </article>
    <article class="offer">
@@ -270,11 +275,11 @@
     <h3>În tururi</h3>
     <p class="how">Tot drumul unei piese: măsurat, debitat, încleiat, șlefuit, finisat. Singurele alegeri cu trei tururi.</p>
     <ul class="facts2"><li>2–3 × 3 ore</li><li>max. 6 persoane</li></ul>
-    <ul class="acts">
+    <details class="actd"><summary>Ce construiești</summary><ul class="acts">
      <li><b>Scăunelul</b><span class="tur"><em>Turul 1:</em> măsurat și debitat · <em>Turul 2:</em> încleiat · <em>Turul 3:</em> șlefuit și finisat</span></li>
      <li><b>Cutia cu coadă de rândunică</b><span class="tur"><em>Turul 1:</em> trasat și tăiat îmbinările · <em>Turul 2:</em> încleiat și finisat</span></li>
      <li><b>Taburetul</b><span class="tur"><em>Turul 1:</em> picioare și cadru · <em>Turul 2:</em> blat, șlefuit, ulei</span></li>
-    </ul>
+    </ul></details>
     <p class="price">450–650 lei<small>pentru toate tururile, după piesă</small></p>
    </article>
   </div>
@@ -460,6 +465,9 @@
    ${liber?`<a class="btn b-red" href="${wa(`Bună ziua, aș vrea să rezerv la atelierul „${t}” (${tr.toLowerCase()}) din ${zi.toLowerCase()}, ${ora.split('–')[0]}.`)}" target="_blank" rel="noopener">Rezervă</a>`:`<a class="btn b-line" href="${wa(`Bună ziua, atelierul „${t}” din ${zi.toLowerCase()} e complet. Mă puneți pe lista de așteptare?`)}" target="_blank" rel="noopener">Listă de așteptare</a>`}
   </li>`}).join('');
  if(!next.length)ol.hidden=true;
+ if(next.length>4){[...ol.children].slice(4).forEach(li=>li.hidden=true);const mb=document.createElement('button');mb.type='button';mb.className='btn b-line calmore';mb.textContent='Mai multe date';mb.onclick=()=>{[...ol.children].forEach(li=>li.hidden=false);mb.remove()};ol.after(mb);}
+ // liste pliabile pe mobil, deschise pe desktop
+ document.querySelectorAll('.actd').forEach(d=>{if(innerWidth>600)d.open=true});
 
  const sel=document.getElementById('f-tip');
  const dated=next.filter(d=>d[3]!=='deschis'&&d[7]).map(d=>`${d[5]}, ${d[4].toLowerCase()} (${d[1].toLowerCase()})`);
@@ -483,5 +491,6 @@
  });
 }
 </script>
+<script>{const b=document.querySelector('.menu'),n=document.getElementById('nav');const set=o=>{b.setAttribute('aria-expanded',o);n.classList.toggle('open',o)};b.onclick=()=>set(b.getAttribute('aria-expanded')!=='true');n.addEventListener('click',e=>{if(e.target.closest('a'))set(false)})}</script>
 </body>
 </html>
