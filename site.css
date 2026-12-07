@@ -165,3 +165,6 @@ form{grid-template-columns:minmax(0,1fr)}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.strip img,.gal img,.proc img{transition:none}}
 .more{display:inline-block;margin-top:14px;font-weight:600;color:var(--tan-d);text-underline-offset:3px}
 .more:hover{color:var(--ink)}
+
+.contact dd a,footer a{color:inherit;text-decoration-color:var(--tan);text-underline-offset:3px}
+.contact dd a:hover,footer a:hover{color:var(--tan)}
