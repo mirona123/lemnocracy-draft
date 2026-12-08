@@ -404,3 +404,7 @@ html[lang="en"] .hero .sub span{display:block}
 .who figcaption{font-family:"Lexend Giga",Arial,sans-serif;font-size:11px;letter-spacing:.14em;text-transform:uppercase;text-align:center;margin-top:8px}
 .brief .who{width:clamp(100px,10vw,130px)}
 @media(max-width:600px){.who{width:104px;margin:0 0 8px 16px}}
+/* Logo nou de la agenție (v1): pumn + wordmark într-un singur SVG */
+body .logo img{height:58px;width:auto}
+body footer .logo img{height:52px}
+@media(max-width:760px){body .logo img{height:46px}}
